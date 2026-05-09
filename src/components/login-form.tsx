@@ -63,7 +63,7 @@ export function LoginForm({
                 try {
                   await authClient.signIn.social({
                     provider: "github",
-                    callbackURL: "/",
+                    callbackURL: "/todo",
                   });
                 } finally {
                   setIsGithubLoading(false);
